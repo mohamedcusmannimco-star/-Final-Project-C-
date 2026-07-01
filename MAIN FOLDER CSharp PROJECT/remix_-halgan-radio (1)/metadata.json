@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Halgan Radio",
+  "description": "A comprehensive radio management system for Halgan Radio to manage users, programs, broadcasts, statistics, and reports with role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
